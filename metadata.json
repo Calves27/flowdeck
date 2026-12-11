@@ -1,0 +1,6 @@
+{
+  "name": "FlowDeck — Workspace Master Prompt & Alur Kerja AI",
+  "description": "Kelola, parametrisasi, dan jalankan master prompt AI lintas Gemini, Claude, dan ChatGPT dalam satu workspace terstruktur untuk kreator dan tim.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
